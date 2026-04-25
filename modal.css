@@ -1,0 +1,12 @@
+.box{
+	width: 260px;
+	height: 150px;
+	padding: 10px;
+	border: 2px solid gray;
+}
+.box input{
+		padding: 5px;
+		margin: 10px;
+		display: flex;
+		flex-direction: column;
+}
